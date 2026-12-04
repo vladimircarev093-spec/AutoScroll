@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoScroll</string>
+    <string name="service_desc">Каждые N секунд нажимает «Поделиться», «Скопировать ссылку» и листает видео вверх.</string>
+</resources>
